@@ -13,8 +13,13 @@ Whether you're fixing bugs, adding new features, or improving docs — we apprec
    git clone https://github.com/your-username/glucose_tracker.git
 
 3.	Create a new branch:
+4.	Make your changes
+5.	Commit and push:
    ```bash
-git checkout -b feature/YourFeatureName
+git add .
+git commit -m "Add: Your feature name"
+git push origin feature/YourFeatureName
+
 
 
 6.	Submit a Pull Request on GitHub
