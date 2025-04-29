@@ -14,7 +14,8 @@ Whether you're fixing bugs, adding new features, or improving docs — we apprec
 
 3.	Create a new branch:
 4.	Make your changes
-5.	Commit and push:
+5. Commit and push:
+
    ```bash
    git add .
    git commit -m "Add: Your feature name"
