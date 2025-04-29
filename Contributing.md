@@ -16,12 +16,6 @@ Whether you're fixing bugs, adding new features, or improving docs — we apprec
    ```bash
 git checkout -b feature/YourFeatureName
 
-4.	Make your changes
-5.	Commit and push:
-   ```bash
-git add .
-git commit -m "Add: Your feature name"
-git push origin feature/YourFeatureName
 
 6.	Submit a Pull Request on GitHub
 	
