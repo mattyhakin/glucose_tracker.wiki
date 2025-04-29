@@ -13,13 +13,13 @@ Whether you're fixing bugs, adding new features, or improving docs — we apprec
    git clone https://github.com/your-username/glucose_tracker.git
 
 3.	Create a new branch:
-
+   ```bash
 git checkout -b feature/YourFeatureName
 
 
 4.	Make your changes
 5.	Commit and push:
-
+   ```bash
 git add .
 git commit -m "Add: Your feature name"
 git push origin feature/YourFeatureName
