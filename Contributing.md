@@ -20,7 +20,5 @@ git add .
 git commit -m "Add: Your feature name"
 git push origin feature/YourFeatureName
 
-
-
 6.	Submit a Pull Request on GitHub
 	
