@@ -20,4 +20,51 @@ python reset_data.py
 All of your glucose, HbA1c, and supply records are stored as .csv files inside the /data/ folder.
 </details>
 
+<details>
 
+<summary><strong>4. Can I import my own glucose data?</strong></summary>
+
+Yes! Use the Import CSV option in the app. To help you get started, a correctly formatted file is available in /examples/import_me.csv.
+</details>
+
+<details>
+
+<summary><strong>5. What if I accidentally delete my data?</strong></summary>
+
+Just run:
+python reset_data.py
+
+That will restore the blank template files from the /templates/ folder.
+</details>
+
+<details>
+<summary><strong>6. Can I use this app on my phone or tablet?</strong></summary>
+
+Yes! The app is responsive and mobile-friendly. We recommend landscape mode on smaller screens.
+
+</details>
+
+<details>
+<summary><strong>7. Can I track insulin doses or medication timings?</strong></summary>
+
+Not yet — but this is on the roadmap for a future release. Stay tuned via [milestones](https://github.com/mattyhakin/glucose_tracker/milestones).
+
+</details>
+
+<details>
+<summary><strong>8. Is my data private?</strong></summary>
+
+Your data stays in the repo where the app is deployed. If you’re using GitHub and Streamlit Cloud, consider making your repo private for full control.
+
+</details>
+
+<details>
+<summary><strong>9. How can I contribute to this project?</strong></summary>
+
+We welcome contributions! See our [CONTRIBUTING.md](https://github.com/mattyhakin/glucose_tracker/wiki/FAQ/CONTRIBUTING.md) for details. In short:
+	•	Fork the repo
+	•	Create a new branch
+	•	Make your changes
+	•	Open a Pull Request
+
+</details>
